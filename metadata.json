@@ -1,6 +1,0 @@
-{
-  "name": "LinguaStep — 3000 Kelimelik İngilizce Okuma, Dinleme ve Kelime Stüdyosu",
-  "description": "A1'den C1'e 3000 temel İngilizce kelime, sesli okuma parçaları, dikte laboratuvarı ve aralıklı tekrar kartları ile kapsamlı İngilizce öğrenme uygulaması.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
